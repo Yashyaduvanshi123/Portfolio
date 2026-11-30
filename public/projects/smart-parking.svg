@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090910"/>
+      <stop offset="55%" stop-color="#110e24"/>
+      <stop offset="100%" stop-color="#06141d"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)"/>
+  <circle cx="620" cy="110" r="210" fill="url(#glow1)"/>
+  <g opacity="0.18" stroke="#ffffff" stroke-width="0.6">
+    <path d="M0 80H800M0 160H800M0 240H800M0 320H800M0 400H800"/>
+    <path d="M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500M600 0V500M700 0V500"/>
+  </g>
+  <!-- Dashboard Frame -->
+  <rect x="52" y="48" width="696" height="404" rx="20" fill="#0c0d16" fill-opacity="0.88" stroke="url(#accent1)" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="84" cy="76" r="5" fill="#f43f5e" opacity="0.8"/>
+  <circle cx="102" cy="76" r="5" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="120" cy="76" r="5" fill="#10b981" opacity="0.8"/>
+  <rect x="150" y="67" width="180" height="18" rx="9" fill="#181928"/>
+  <rect x="610" y="66" width="110" height="20" rx="10" fill="#22d3ee" fill-opacity="0.15" stroke="#22d3ee" stroke-opacity="0.4"/>
+  <text x="633" y="80" fill="#67e8f9" font-family="monospace" font-size="10">LIVE SYNC</text>
+
+  <!-- Parking Slot Grid -->
+  <rect x="78" y="114" width="410" height="308" rx="14" fill="#111320" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="98" y="142" fill="#e4e4e7" font-family="sans-serif" font-size="13" font-weight="600">REAL-TIME BAY STATUS</text>
+  <!-- Slots Row 1 -->
+  <rect x="98" y="162" width="80" height="104" rx="10" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="122" y="206" fill="#34d399" font-family="monospace" font-size="14" font-weight="700">A-01</text>
+  <text x="118" y="228" fill="#6ee7b7" font-family="monospace" font-size="10">OPEN</text>
+
+  <rect x="194" y="162" width="80" height="104" rx="10" fill="#8b5cf6" fill-opacity="0.15" stroke="#8b5cf6" stroke-opacity="0.6"/>
+  <text x="218" y="206" fill="#c4b5fd" font-family="monospace" font-size="14" font-weight="700">A-02</text>
+  <text x="206" y="228" fill="#a78bfa" font-family="monospace" font-size="10">OCCUPIED</text>
+
+  <rect x="290" y="162" width="80" height="104" rx="10" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.6"/>
+  <text x="314" y="206" fill="#67e8f9" font-family="monospace" font-size="14" font-weight="700">A-03</text>
+  <text x="303" y="228" fill="#22d3ee" font-family="monospace" font-size="10">BOOKED</text>
+
+  <rect x="386" y="162" width="80" height="104" rx="10" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="410" y="206" fill="#34d399" font-family="monospace" font-size="14" font-weight="700">A-04</text>
+  <text x="406" y="228" fill="#6ee7b7" font-family="monospace" font-size="10">OPEN</text>
+
+  <!-- Slots Row 2 -->
+  <rect x="98" y="284" width="80" height="104" rx="10" fill="#8b5cf6" fill-opacity="0.15" stroke="#8b5cf6" stroke-opacity="0.6"/>
+  <text x="122" y="328" fill="#c4b5fd" font-family="monospace" font-size="14" font-weight="700">B-01</text>
+  <text x="110" y="350" fill="#a78bfa" font-family="monospace" font-size="10">OCCUPIED</text>
+
+  <rect x="194" y="284" width="80" height="104" rx="10" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="218" y="328" fill="#34d399" font-family="monospace" font-size="14" font-weight="700">B-02</text>
+  <text x="214" y="350" fill="#6ee7b7" font-family="monospace" font-size="10">OPEN</text>
+
+  <rect x="290" y="284" width="80" height="104" rx="10" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="314" y="328" fill="#34d399" font-family="monospace" font-size="14" font-weight="700">B-03</text>
+  <text x="310" y="350" fill="#6ee7b7" font-family="monospace" font-size="10">OPEN</text>
+
+  <rect x="386" y="284" width="80" height="104" rx="10" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.6"/>
+  <text x="410" y="328" fill="#67e8f9" font-family="monospace" font-size="14" font-weight="700">B-04</text>
+  <text x="399" y="350" fill="#22d3ee" font-family="monospace" font-size="10">BOOKED</text>
+
+  <!-- Right Panel: QR Pass + Fee -->
+  <rect x="510" y="114" width="212" height="190" rx="14" fill="#111320" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <text x="530" y="142" fill="#e4e4e7" font-family="sans-serif" font-size="12" font-weight="600">QR ENTRY PASS</text>
+  <rect x="556" y="160" width="120" height="120" rx="12" fill="#090a12" stroke="#22d3ee" stroke-opacity="0.4"/>
+  <!-- Stylized QR blocks -->
+  <rect x="572" y="176" width="26" height="26" rx="4" stroke="#22d3ee" stroke-width="3"/>
+  <rect x="580" y="184" width="10" height="10" fill="#22d3ee"/>
+  <rect x="634" y="176" width="26" height="26" rx="4" stroke="#8b5cf6" stroke-width="3"/>
+  <rect x="642" y="184" width="10" height="10" fill="#8b5cf6"/>
+  <rect x="572" y="238" width="26" height="26" rx="4" stroke="#8b5cf6" stroke-width="3"/>
+  <rect x="580" y="246" width="10" height="10" fill="#8b5cf6"/>
+  <rect x="612" y="182" width="10" height="10" fill="#e4e4e7"/>
+  <rect x="612" y="204" width="10" height="10" fill="#22d3ee"/>
+  <rect x="632" y="214" width="14" height="14" fill="#e4e4e7"/>
+  <rect x="612" y="236" width="14" height="14" fill="#22d3ee"/>
+  <rect x="642" y="244" width="16" height="16" fill="#8b5cf6"/>
+
+  <rect x="510" y="320" width="212" height="102" rx="14" fill="#111320" stroke="#22d3ee" stroke-opacity="0.3"/>
+  <text x="530" y="348" fill="#a1a1aa" font-family="monospace" font-size="11">FEE CALCULATION</text>
+  <text x="530" y="384" fill="url(#accent1)" font-family="sans-serif" font-size="28" font-weight="700">₹ 60.00</text>
+  <text x="530" y="405" fill="#71717a" font-family="monospace" font-size="10">02h 15m • BAY A-03</text>
+</svg>

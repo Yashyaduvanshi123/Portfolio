@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="100%" stop-color="#0d1124"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg3)"/>
+  <g opacity="0.2" stroke="#22d3ee" stroke-width="0.7">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M160 0V500M320 0V500M480 0V500M640 0V500"/>
+  </g>
+  <!-- CV Detection Bounding Box 1 -->
+  <rect x="110" y="130" width="290" height="220" rx="10" stroke="#22d3ee" stroke-width="2" stroke-dasharray="8 6" fill="#22d3ee" fill-opacity="0.05"/>
+  <rect x="110" y="102" width="175" height="28" rx="6" fill="#22d3ee"/>
+  <text x="122" y="120" fill="#050505" font-family="monospace" font-size="12" font-weight="700">VEHICLE_ID: 04 • 98.4%</text>
+  <!-- Stylized Car Silhouette -->
+  <path d="M150 280 L175 230 L240 208 L315 208 L355 242 L370 280 Z" fill="#1e293b" stroke="#67e8f9" stroke-width="2"/>
+  <circle cx="200" cy="290" r="22" fill="#090d16" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="322" cy="290" r="22" fill="#090d16" stroke="#22d3ee" stroke-width="3"/>
+
+  <!-- Assignment HUD -->
+  <rect x="448" y="110" width="268" height="280" rx="16" fill="#0d101d" stroke="#8b5cf6" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="472" y="146" fill="#c4b5fd" font-family="monospace" font-size="13" font-weight="700">CV / ML PIPELINE</text>
+  <rect x="472" y="172" width="220" height="44" rx="10" fill="#15192e" stroke="#22d3ee" stroke-opacity="0.35"/>
+  <text x="488" y="198" fill="#e4e4e7" font-family="monospace" font-size="12">CLASS: SEDAN</text>
+  <rect x="472" y="232" width="220" height="44" rx="10" fill="#15192e" stroke="#8b5cf6" stroke-opacity="0.35"/>
+  <text x="488" y="258" fill="#e4e4e7" font-family="monospace" font-size="12">ASSIGNED: ZONE-B2</text>
+  <rect x="472" y="292" width="220" height="44" rx="10" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="488" y="318" fill="#34d399" font-family="monospace" font-size="12">STATUS: VERIFIED</text>
+</svg>
